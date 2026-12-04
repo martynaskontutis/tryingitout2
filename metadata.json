@@ -1,0 +1,8 @@
+{
+  "name": "Atelier Blur",
+  "description": "An interactive graphic design mentorship studio and game teaching Adobe Creative Cloud programmes through live visual animations and avant-garde editorial inspiration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
